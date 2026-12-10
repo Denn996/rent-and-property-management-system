@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+:root {
+  --eye-canvas: #0b1526;
+  --eye-surface: #122038;
+  --eye-surface-muted: #182946;
+  --eye-border: #263c61;
+  --eye-ink: #e6edf7;
+  --eye-ink-muted: #9fb0c9;
+  --eye-accent: #10b981;
+  --eye-accent-hover: #059669;
+  --eye-accent-soft: #0f332c;
+
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--eye-ink);
+  background: var(--eye-canvas);
+  color-scheme: dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  color: var(--eye-ink);
+  background-color: var(--eye-canvas);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid rgb(16 185 129 / 40%);
+  outline-offset: 2px;
+}
+
+::selection {
+  color: #ecfdf5;
+  background: #065f46;
+}
+
+@layer components {
+  .btn-emerald {
+    background-image: linear-gradient(135deg, #059669 0%, #10b981 100%);
+    color: #f8fafc;
+    box-shadow: 0 6px 18px -4px rgb(16 185 129 / 0.35), inset 0 1px 0 rgb(255 255 255 / 0.16);
+    transition: transform 150ms ease, box-shadow 150ms ease, filter 150ms ease, opacity 150ms ease;
+  }
+
+  .btn-emerald:hover:not(:disabled) {
+    background-image: linear-gradient(135deg, #047857 0%, #059669 100%);
+    box-shadow: 0 10px 22px -4px rgb(16 185 129 / 0.48), inset 0 1px 0 rgb(255 255 255 / 0.2);
+    transform: translateY(-1px);
+  }
+
+  .btn-emerald:active:not(:disabled) {
+    transform: translateY(0);
+    box-shadow: 0 4px 12px -2px rgb(16 185 129 / 0.35);
+  }
+
+  .btn-emerald-dark {
+    background-image: linear-gradient(135deg, #0f766e 0%, #0d9488 100%);
+    color: #f8fafc;
+    box-shadow: 0 6px 16px -4px rgb(13 148 136 / 0.32), inset 0 1px 0 rgb(255 255 255 / 0.14);
+    transition: transform 150ms ease, box-shadow 150ms ease, opacity 150ms ease;
+  }
+
+  .btn-emerald-dark:hover:not(:disabled) {
+    background-image: linear-gradient(135deg, #065f46 0%, #0f766e 100%);
+    box-shadow: 0 10px 20px -4px rgb(13 148 136 / 0.44), inset 0 1px 0 rgb(255 255 255 / 0.16);
+    transform: translateY(-1px);
+  }
+
+  .btn-emerald-dark:active:not(:disabled) {
+    transform: translateY(0);
+  }
+
+  .btn-emerald-soft {
+    background-color: #162947;
+    border: 1px solid #2b5460;
+    color: #6ee7b7;
+    box-shadow: 0 1px 3px rgb(4 9 20 / 0.3);
+    transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, box-shadow 150ms ease, transform 150ms ease;
+  }
+
+  .btn-emerald-soft:hover:not(:disabled) {
+    background-color: #1b3656;
+    border-color: #34d399;
+    color: #a7f3d0;
+    box-shadow: 0 4px 12px -3px rgb(16 185 129 / 0.25);
+    transform: translateY(-1px);
+  }
+
+  .btn-emerald-soft:active:not(:disabled) {
+    transform: translateY(0);
+  }
+
+  .btn-emerald-hero {
+    background-image: linear-gradient(135deg, #059669 0%, #10b981 100%);
+    border: 1px solid #6ee7b7;
+    color: #f8fafc;
+    box-shadow: 0 8px 22px -4px rgb(16 185 129 / 0.4);
+    transition: transform 150ms ease, box-shadow 150ms ease, background-image 150ms ease;
+  }
+
+  .btn-emerald-hero:hover:not(:disabled) {
+    background-image: linear-gradient(135deg, #047857 0%, #059669 100%);
+    box-shadow: 0 12px 26px -4px rgb(16 185 129 / 0.52);
+    transform: translateY(-1px);
+  }
+
+  .btn-amber-soft {
+    background-color: #2c2110;
+    border: 1px solid #855b16;
+    color: #fcd34d;
+    transition: background-color 150ms ease, border-color 150ms ease, transform 150ms ease;
+  }
+
+  .btn-amber-soft:hover:not(:disabled) {
+    background-color: #3b2c14;
+    border-color: #f59e0b;
+    transform: translateY(-1px);
+  }
+}

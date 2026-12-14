@@ -21,7 +21,7 @@ export default function AuthLayout({ children }) {
             <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#122038] text-[#34d399] shadow-sm">
               <Building2 className="h-6 w-6" aria-hidden="true" />
             </span>
-            <span className="text-xl font-bold tracking-tight">Haven</span>
+            <span className="text-xl font-bold tracking-tight">Haven Rental and property Management System.</span>
           </div>
           <div className="relative max-w-md">
             <span className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#cbd5e1]/25 bg-[#e6edf7]/10 px-3 py-1.5 text-xs font-medium text-[#d1fae5]">

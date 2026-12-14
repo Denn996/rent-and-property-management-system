@@ -26,7 +26,7 @@ export default function AuthLayout({ children }) {
           <div className="relative max-w-md">
             <span className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#cbd5e1]/25 bg-[#e6edf7]/10 px-3 py-1.5 text-xs font-medium text-[#d1fae5]">
               <ShieldCheck className="h-4 w-4" aria-hidden="true" />
-              Calm, eye-friendly rent management
+              Secure and reliable
             </span>
             <h1 className="text-4xl font-semibold leading-tight tracking-tight xl:text-5xl">
               Your properties, in good hands.

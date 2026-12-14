@@ -30,7 +30,7 @@ export default function DashboardShell({ children }) {
             </div>
             <div className="min-w-0">
               <p className="truncate text-sm font-bold tracking-tight text-[#e6edf7]">Haven</p>
-              <p className="hidden text-xs text-[#9fb0c9] sm:block">Area rentals &amp; Daraja M-Pesa management</p>
+              <p className="hidden text-xs text-[#9fb0c9] sm:block">Rent &amp; property management system.</p>
             </div>
           </div>
 
